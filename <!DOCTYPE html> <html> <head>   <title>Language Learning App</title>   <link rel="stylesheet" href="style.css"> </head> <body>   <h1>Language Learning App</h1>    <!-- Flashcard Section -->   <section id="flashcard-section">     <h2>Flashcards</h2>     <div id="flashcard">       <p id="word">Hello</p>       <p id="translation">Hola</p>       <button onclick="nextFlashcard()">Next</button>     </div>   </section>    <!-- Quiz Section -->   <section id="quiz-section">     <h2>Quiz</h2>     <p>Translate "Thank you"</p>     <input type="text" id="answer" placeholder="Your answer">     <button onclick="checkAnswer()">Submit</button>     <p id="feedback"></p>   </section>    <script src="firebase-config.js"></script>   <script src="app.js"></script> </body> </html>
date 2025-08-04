@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Language Learning App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Language Learning App</h1>
+
+  <!-- Flashcard Section -->
+  <section id="flashcard-section">
+    <h2>Flashcards</h2>
+    <div id="flashcard">
+      <p id="word">Hello</p>
+      <p id="translation">Hola</p>
+      <button onclick="nextFlashcard()">Next</button>
+    </div>
+  </section>
+
+  <!-- Quiz Section -->
+  <section id="quiz-section">
+    <h2>Quiz</h2>
+    <p>Translate "Thank you"</p>
+    <input type="text" id="answer" placeholder="Your answer">
+    <button onclick="checkAnswer()">Submit</button>
+    <p id="feedback"></p>
+  </section>
+
+  <script src="firebase-config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
